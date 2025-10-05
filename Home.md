@@ -8,3 +8,8 @@ This pack is themed with a lot of blue, hope you like IT!
 [Download via Modrinth](https://modrinth.com/resourcepack/devfault) 
 
 [Report a bug](https://github.com/itzdevnick/devfault/issues) 
+
+### DevFault Wiki
+
+This is DevFault's wiki page.
+Here, you can see everything about DevFault.

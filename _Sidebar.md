@@ -1,1 +1,6 @@
-<img width="1111" height="1111" alt="pack" src="https://github.com/user-attachments/assets/5e4fa1e6-d3e6-4f1b-9fff-9ba8a632772c" />
+## DevFault Wiki
+[Download via Modrinth](https://modrinth.com/resourcepack/devfault)
+
+[Download via Github Releases](https://github.com/itzdevnick/devfault/releases)
+
+[Report an bug](https://github.com/itzdevnick/devfault/issues)

@@ -1,15 +1,8 @@
 ## **DevFault 1.21**
-For the players, by the players.
-This, is DevFault.
-Credits to whoever is in the Credits.txt file.
-This pack is themed with a lot of blue, hope you like IT!
+Welcome to DevFault's Wiki.
+Have any questions about the resource pack? You can find them here, or [make a question here](https://github.com/itzdevnick/devfault/issues)
 
-### Pack Info
-[Download via Modrinth](https://modrinth.com/resourcepack/devfault) 
+You will find all related DevFault things here.
 
-[Report a bug](https://github.com/itzdevnick/devfault/issues) 
+Have fun!
 
-### DevFault Wiki
-
-This is DevFault's wiki page.
-Here, you can see everything about DevFault.
